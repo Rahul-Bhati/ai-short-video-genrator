@@ -21,7 +21,7 @@
     "@radix-ui/react-select": "^2.1.1",
     "@radix-ui/react-slot": "^1.1.0",
     "@radix-ui/react-tabs": "^1.1.1",
-    "@remotion/cli": "4.0.216",
+    "@remotion/cli": "4.0.468",
     "assemblyai": "^4.7.0",
     "axios": "^1.7.7",
     "class-variance-authority": "^0.7.0",
